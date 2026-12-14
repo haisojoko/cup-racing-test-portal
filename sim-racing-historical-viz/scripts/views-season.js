@@ -633,8 +633,23 @@ function renderSortableTable(containerId, columns, rows, options = {}) {
   if (container) {
     container.innerHTML = `<div class="table-wrap">${html}</div>`;
     container.addEventListener("click", handleSortHeaderClick);
+    fitTableWraps(container);
   }
   return html;
+}
+
+// Sticky table headers (see .table-wrap in styles.css). A table that fits its
+// card scrolls with the page, and its header row sticks under the top bar;
+// one wider than its card keeps a sideways scroll box. Measured in scroll mode
+// first, so a table that can't be measured yet (hidden) stays scrollable.
+function fitTableWraps(root) {
+  const wraps = Array.from((root || document).querySelectorAll(".table-wrap"));
+  wraps.forEach((w) => w.classList.remove("table-wrap--fits"));
+  const fits = wraps.map((w) => {
+    const table = w.querySelector("table");
+    return Boolean(table) && w.clientWidth > 0 && table.offsetWidth <= w.clientWidth;
+  });
+  wraps.forEach((w, i) => w.classList.toggle("table-wrap--fits", fits[i]));
 }
 
 function handleSortHeaderClick(event) {
@@ -658,6 +673,7 @@ function handleSortHeaderClick(event) {
   const sorted = applySortToRows(entry.columns, entry.rows, entry.sortKey, entry.sortDir);
   const html = renderDataTable(entry.columns, sorted, { ...entry.options, sortKey: entry.sortKey, sortDir: entry.sortDir });
   container.innerHTML = `<div class="table-wrap">${html}</div>`;
+  fitTableWraps(container);
 }
 
 function applySortToRows(columns, rows, sortKey, sortDir) {

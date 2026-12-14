@@ -150,7 +150,30 @@ function init() {
   applyRouteFromLocation();
   bindEvents();
   window.addEventListener("popstate", handlePopState);
+  watchStickyTableHeaders();
   loadData();
+}
+
+// Sticky table headers (see .table-wrap in styles.css): re-measure which
+// tables fit their card, and the top bar the headers sit under, whenever the
+// content area changes size (a new view, a shown tab, a window resize). One
+// pass per frame, after layout.
+function watchStickyTableHeaders() {
+  let queued = false;
+  const refit = () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => {
+      queued = false;
+      const bar = document.querySelector(".topbar");
+      if (bar) document.documentElement.style.setProperty("--topbar-height", `${bar.offsetHeight}px`);
+      fitTableWraps();
+    });
+  };
+  const content = document.querySelector(".content");
+  if (content && typeof ResizeObserver !== "undefined") new ResizeObserver(refit).observe(content);
+  window.addEventListener("resize", refit);
+  refit();
 }
 
 function cacheRefs() {
@@ -347,6 +370,7 @@ function initDefaults(dataset) {
 function render() {
   renderTabState();
   renderActiveView();
+  fitTableWraps();
 }
 
 function renderTabState() {
