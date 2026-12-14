@@ -719,7 +719,10 @@ function renderCompareView(dataset) {
     <div class="card mb-1">
       <div class="card__header">
         <h3 class="card__title">Select Drivers</h3>
-        <span class="badge">${state.selectedDrivers.length} / ${MAX_COMPARE_DRIVERS}</span>
+        <div class="card__controls">
+          <span class="badge">${state.selectedDrivers.length} / ${MAX_COMPARE_DRIVERS}</span>
+          ${state.selectedDrivers.length ? `<button class="btn btn--sm" type="button" id="compare-clear">Clear</button>` : ""}
+        </div>
       </div>
       <div class="card__body">
         <div class="chip-picker" id="compare-picker">
@@ -812,6 +815,11 @@ function renderCompareView(dataset) {
     const btn = e.target.closest("button[data-driver]");
     if (!btn) return;
     toggleComparisonDriver(btn.dataset.driver);
+    renderCompareView(dataset);
+  });
+
+  document.getElementById("compare-clear")?.addEventListener("click", () => {
+    state.selectedDrivers = [];
     renderCompareView(dataset);
   });
 
