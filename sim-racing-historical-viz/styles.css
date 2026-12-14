@@ -870,8 +870,12 @@ button, input, select, textarea { font: inherit; }
 }
 
 /* ---- Tables ---- */
+/* The wrapper scrolls wide tables sideways, which also makes it the box a
+   sticky header sticks to. Capping its height lets a long table scroll inside
+   it, so the header row stays in view all the way down. */
 .table-wrap {
-  overflow-x: auto;
+  overflow: auto;
+  max-height: 75vh;
   -webkit-overflow-scrolling: touch;
   border-radius: var(--radius-md);
 }
@@ -891,10 +895,12 @@ button, input, select, textarea { font: inherit; }
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-muted);
-  border-bottom: 2px solid var(--border);
+  /* A shadow, not a border: in a collapsed-border table the border stays
+     behind with the rows when the header row is stuck. */
+  box-shadow: inset 0 -2px 0 var(--border);
   background: var(--surface);
   white-space: nowrap;
-  /* Keep column labels visible while scrolling long standings tables. */
+  /* Keep column labels visible while scrolling a long table (see .table-wrap). */
   position: sticky;
   top: 0;
   z-index: 3;
