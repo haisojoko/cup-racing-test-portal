@@ -359,6 +359,16 @@ function buildRaceSwitcher(ev) {
   return `<div class="subtab-nav subtab-nav--inline" id="race-switcher">${btns}</div>`;
 }
 
+// League notes for the selected race: what the result files can't show, such
+// as a win the driver asked to forfeit (race-processor config raceNotes).
+function buildRaceNotes(race) {
+  const notes = (race && race.notes) || [];
+  return notes
+    .filter((n) => n && n.text)
+    .map((n) => `<p class="race-note mb-1"><strong>Note:</strong> ${escapeHtml(n.text)}</p>`)
+    .join("");
+}
+
 // ---------------------------------------------------------------------------
 // Tab 1 — Weekend: how the weekend was won. Qualifying, then the result with
 // grid movement folded in, then the lap-by-lap battle.
@@ -369,6 +379,7 @@ function renderWeekendTabView(ev, race, seasonData) {
   return `
     ${buildQualifyingCard(ev)}
     ${buildRaceSwitcher(ev)}
+    ${buildRaceNotes(race)}
     ${buildResultCard(race, state.races.raceId, seasonData)}
     ${buildBattleSection(race, state.races.raceId)}`;
 }
@@ -485,6 +496,7 @@ function renderPaceTabView(ev, race, seasonData) {
 
   return `
     ${buildRaceSwitcher(ev)}
+    ${buildRaceNotes(race)}
     <div class="card">
       <div class="card__header">
         <h3 class="card__title">Race ${escapeHtml(state.races.raceId)} — Pace &amp; Consistency</h3>
@@ -514,6 +526,7 @@ function renderRacecraftTabView(ev, race, seasonData) {
   const crossClass = contacts.filter((c) => c.isCrossClass).length;
   return `
     ${buildRaceSwitcher(ev)}
+    ${buildRaceNotes(race)}
     ${buildOvertakesSection(race, state.races.raceId)}
     <div class="card mt-1">
       <div class="card__header">
@@ -1445,7 +1458,7 @@ if (typeof module !== "undefined" && module.exports) {
     medianOf, cleanLapPool, lapDeviation, paceDeviationOf, fmtDeviation,
     computeGridToFlagRows,
     raceSeasonKey, sortedRaceSeasonIds, collectSeasonRaces, seasonDriverList,
-    sortedEvents, sortedRaceIds,
+    sortedEvents, sortedRaceIds, buildRaceNotes,
     buildBattleSeries, laneTicks, computeResultRows, computeContactRows,
     computePaceRows, computeOvertakeTallies, computeQualGaps,
     computeHeadToHead, computeH2HQualRows, computeH2HRaceRows, overtakesMadeBy,

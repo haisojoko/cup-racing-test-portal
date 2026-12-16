@@ -756,3 +756,21 @@ describe("class-aware columns", () => {
     expect(col.sortValue({ className: "Street" })).toBe(1);
   });
 });
+
+describe("buildRaceNotes", () => {
+  globalThis.escapeHtml = globalThis.escapeHtml || ((s) => String(s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"));
+  const { buildRaceNotes } = races;
+
+  it("shows each league note for the race, escaped", () => {
+    const html = buildRaceNotes({ notes: [{ text: "James asked that his win be <forfeited>.", drivers: ["James"] }] });
+    expect(html).toContain('class="race-note');
+    expect(html).toContain("James asked that his win be &lt;forfeited&gt;.");
+  });
+
+  it("is empty when the race has no notes", () => {
+    expect(buildRaceNotes({})).toBe("");
+    expect(buildRaceNotes(null)).toBe("");
+    expect(buildRaceNotes({ notes: [{ text: "" }] })).toBe("");
+  });
+});
