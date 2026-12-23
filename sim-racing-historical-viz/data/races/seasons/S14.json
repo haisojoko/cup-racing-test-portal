@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S14",
-  "lastUpdated": "2026-12-16T04:08:44.023923+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.174234+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2025-04-15-00-heartlake",
-      "signature": "0473bea7592a2fcf",
+      "signature": "7633018b24475517",
       "venue": "00 Heartlake",
       "date": "2025-04-15",
       "track": "csp/2144/../00_heartlake",
@@ -3065,7 +3065,7 @@
     },
     {
       "eventId": "2025-04-22-g333-sachsenring-2022",
-      "signature": "913807a2b0189d04",
+      "signature": "9565206ab9fcbfba",
       "venue": "G333 Sachsenring 2022",
       "date": "2025-04-22",
       "track": "csp/2144/../g333_sachsenring_2022",
@@ -8347,7 +8347,7 @@
     },
     {
       "eventId": "2025-04-29-00-acopone",
-      "signature": "1a09371d3dd01e3b",
+      "signature": "2b94a1f0b14c7886",
       "venue": "00 Acopone",
       "date": "2025-04-29",
       "track": "csp/2144/../00_acopone",
@@ -14116,7 +14116,7 @@
     },
     {
       "eventId": "2025-05-06-ks-red-bull-ring",
-      "signature": "7fb5016dec9145d7",
+      "signature": "6b74def2bdcb03f6",
       "venue": "Ks Red Bull Ring",
       "date": "2025-05-06",
       "track": "csp/2144/../ks_red_bull_ring",

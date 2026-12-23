@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S23",
-  "lastUpdated": "2026-12-16T04:08:44.841057+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.877470+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2026-06-30-ks-silverstone",
-      "signature": "d0aa37e91484cc45",
+      "signature": "b9a4dc9b5d6aa877",
       "venue": "Ks Silverstone",
       "date": "2026-06-30",
       "track": "csp/2144/../ks_silverstone",
@@ -5969,7 +5969,7 @@
     },
     {
       "eventId": "2026-07-07-spa",
-      "signature": "b52b6a95aaa40090",
+      "signature": "9d435bb702bedc84",
       "venue": "Spa",
       "date": "2026-07-07",
       "track": "csp/2144/../spa",
@@ -12322,7 +12322,7 @@
     },
     {
       "eventId": "2026-07-14-rt-suzuka",
-      "signature": "71f8112c75f695b8",
+      "signature": "261eef93f06cc258",
       "venue": "Rt Suzuka",
       "date": "2026-07-14",
       "track": "csp/2144/../rt_suzuka",
@@ -19109,7 +19109,7 @@
     },
     {
       "eventId": "2026-07-21-vhe-interlagos",
-      "signature": "90156e9b8972679c",
+      "signature": "4002f102f500874c",
       "venue": "Vhe Interlagos",
       "date": "2026-07-21",
       "track": "csp/2144/../vhe_interlagos",

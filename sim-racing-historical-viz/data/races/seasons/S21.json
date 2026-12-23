@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S21",
-  "lastUpdated": "2026-12-16T04:08:44.624064+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.688365+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2026-04-07-kyalami-2016",
-      "signature": "aeb831af5af43c38",
+      "signature": "f0eafa85348c11df",
       "venue": "Kyalami 2016",
       "date": "2026-04-07",
       "track": "csp/2144/../kyalami_2016",
@@ -4527,7 +4527,7 @@
     },
     {
       "eventId": "2026-04-14-shanghai-v2-25",
-      "signature": "4504fe67902a82f1",
+      "signature": "8c4510d57e291a15",
       "venue": "Shanghai V2 25",
       "date": "2026-04-14",
       "track": "csp/2144/../shanghai_v2_25",
@@ -10438,7 +10438,7 @@
     },
     {
       "eventId": "2026-04-21-monza",
-      "signature": "5030094f8d712409",
+      "signature": "e063dcef15adc911",
       "venue": "Monza",
       "date": "2026-04-21",
       "track": "csp/2144/../monza",
@@ -13346,7 +13346,7 @@
     },
     {
       "eventId": "2026-04-28-sepang-v2",
-      "signature": "84f8a651cce07469",
+      "signature": "789c74692f934381",
       "venue": "Sepang V2",
       "date": "2026-04-28",
       "track": "csp/2144/../sepang_v2",

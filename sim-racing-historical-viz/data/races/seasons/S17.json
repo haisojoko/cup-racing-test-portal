@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S17",
-  "lastUpdated": "2026-12-16T04:08:44.249825+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.354724+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2025-08-26-fn-redbullring",
-      "signature": "d3c6bb6119e30d56",
+      "signature": "27b40035576986a4",
       "venue": "Fn Redbullring",
       "date": "2025-08-26",
       "track": "csp/2144/../fn_redbullring",
@@ -4239,7 +4239,7 @@
     },
     {
       "eventId": "2025-09-02-ks-barcelona",
-      "signature": "7a3bc872cb25de86",
+      "signature": "3e6a4969938ce838",
       "venue": "Ks Barcelona",
       "date": "2025-09-02",
       "track": "csp/2144/../ks_barcelona",
@@ -10086,7 +10086,7 @@
     },
     {
       "eventId": "2025-09-09-pinwheel",
-      "signature": "8f82ad7cbd3299df",
+      "signature": "8341f12118c58872",
       "venue": "Pinwheel",
       "date": "2025-09-09",
       "track": "csp/2144/../pinwheel",
@@ -14734,7 +14734,7 @@
     },
     {
       "eventId": "2025-09-16-melbourne22",
-      "signature": "74f91bc896478360",
+      "signature": "3c3cf120e928fa41",
       "venue": "Melbourne22",
       "date": "2025-09-16",
       "track": "csp/2144/../melbourne22",

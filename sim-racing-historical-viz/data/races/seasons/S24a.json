@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S24a",
-  "lastUpdated": "2026-12-16T04:08:44.943811+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.966321+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2026-08-04-gt-dragontrail",
-      "signature": "372117900aa411ac",
+      "signature": "946e340c80fb28bb",
       "venue": "Gt Dragontrail",
       "date": "2026-08-04",
       "track": "csp/2144/../gt_dragontrail",
@@ -9317,7 +9317,7 @@
     },
     {
       "eventId": "2026-08-11-ks-red-bull-ring",
-      "signature": "c7f49528aa1f5d30",
+      "signature": "79dac9816355412f",
       "venue": "Ks Red Bull Ring",
       "date": "2026-08-11",
       "track": "csp/2144/../ks_red_bull_ring",
@@ -15663,7 +15663,7 @@
     },
     {
       "eventId": "2026-08-18-rt-sebring",
-      "signature": "d02c33823c62cd24",
+      "signature": "05b8a24353365e76",
       "venue": "Rt Sebring",
       "date": "2026-08-18",
       "track": "csp/2144/../rt_sebring",
@@ -20938,7 +20938,7 @@
     },
     {
       "eventId": "2026-08-25-rt-fuji-speedway",
-      "signature": "16562184be9f8edf",
+      "signature": "41255ae40124780e",
       "venue": "Rt Fuji Speedway",
       "date": "2026-08-25",
       "track": "csp/2144/../rt_fuji_speedway",

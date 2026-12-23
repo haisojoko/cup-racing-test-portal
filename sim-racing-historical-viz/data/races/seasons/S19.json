@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S19",
-  "lastUpdated": "2026-12-16T04:08:44.436644+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.516292+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2026-01-06-fn-imola",
-      "signature": "3beacc810127cbf4",
+      "signature": "39aeed40b7a9bcad",
       "venue": "Fn Imola",
       "date": "2026-01-06",
       "track": "csp/2144/../fn_imola",
@@ -7805,7 +7805,7 @@
     },
     {
       "eventId": "2026-01-13-acu-unitedstates",
-      "signature": "62a264877a7c5949",
+      "signature": "997116c75b41f6ab",
       "venue": "Acu Unitedstates",
       "date": "2026-01-13",
       "track": "csp/2144/../acu_unitedstates",
@@ -14830,7 +14830,7 @@
     },
     {
       "eventId": "2026-01-20-singapore-2020",
-      "signature": "1720bf205acca4c3",
+      "signature": "74904b7760cfb83b",
       "venue": "Singapore 2020",
       "date": "2026-01-20",
       "track": "csp/2144/../singapore_2020",
@@ -19018,7 +19018,7 @@
     },
     {
       "eventId": "2026-01-27-fn-hungaroring",
-      "signature": "539d7b740ba564bd",
+      "signature": "d345b0ab48c99372",
       "venue": "Fn Hungaroring",
       "date": "2026-01-27",
       "track": "csp/2144/../fn_hungaroring",

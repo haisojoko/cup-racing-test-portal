@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S10",
-  "lastUpdated": "2026-12-16T04:08:43.673340+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.861505+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-10-01-lilski-road-america",
-      "signature": "2e619c99d702c8f3",
+      "signature": "2a610a4d5b128f06",
       "venue": "Lilski Road America",
       "date": "2024-10-01",
       "track": "csp/0/../lilski_road_america",
@@ -6784,7 +6784,7 @@
     },
     {
       "eventId": "2024-10-08-ks-red-bull-ring",
-      "signature": "7157a59a70e92e76",
+      "signature": "573d6e9136404adb",
       "venue": "Ks Red Bull Ring",
       "date": "2024-10-08",
       "track": "csp/0/../ks_red_bull_ring",
@@ -12362,7 +12362,7 @@
     },
     {
       "eventId": "2024-10-15-melbourne22",
-      "signature": "eb7e98c5557af100",
+      "signature": "080395e56cbc4fe1",
       "venue": "Melbourne22",
       "date": "2024-10-15",
       "track": "csp/0/../melbourne22",
@@ -16933,7 +16933,7 @@
     },
     {
       "eventId": "2024-10-22-estoril",
-      "signature": "70ac092fd3dc42a5",
+      "signature": "1dc426fb6965330e",
       "venue": "Estoril",
       "date": "2024-10-22",
       "track": "csp/0/../estoril",

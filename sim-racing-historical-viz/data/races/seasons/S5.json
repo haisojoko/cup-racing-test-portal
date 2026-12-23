@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S5",
-  "lastUpdated": "2026-12-16T04:08:43.330255+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.558259+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-03-12-ks-silverstone",
-      "signature": "55471ca42523f6ee",
+      "signature": "607d5f7a5ec8f0ba",
       "venue": "Ks Silverstone",
       "date": "2024-03-12",
       "track": "csp/0/../ks_silverstone",
@@ -3328,7 +3328,7 @@
     },
     {
       "eventId": "2024-03-19-mugello",
-      "signature": "f9e0ec5d58f80ca0",
+      "signature": "da30b4289659a95a",
       "venue": "Mugello",
       "date": "2024-03-19",
       "track": "csp/0/../mugello",
@@ -7980,7 +7980,7 @@
     },
     {
       "eventId": "2024-03-26-vhe-interlagos",
-      "signature": "63ca554ba89b4c89",
+      "signature": "9f8947f931684610",
       "venue": "Vhe Interlagos",
       "date": "2024-03-26",
       "track": "csp/0/../vhe_interlagos",
@@ -13184,7 +13184,7 @@
     },
     {
       "eventId": "2024-04-02-rt-suzuka",
-      "signature": "c5f9d86b78a3e5af",
+      "signature": "4cb901ed16f24798",
       "venue": "Rt Suzuka",
       "date": "2024-04-02",
       "track": "csp/0/../rt_suzuka",

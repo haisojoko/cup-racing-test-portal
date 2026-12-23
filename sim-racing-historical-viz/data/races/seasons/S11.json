@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S11",
-  "lastUpdated": "2026-12-16T04:08:43.760078+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.939300+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-11-05-00-ajaccio",
-      "signature": "26b2ad4e8f714782",
+      "signature": "15420f81de18eb6f",
       "venue": "00 Ajaccio",
       "date": "2024-11-05",
       "track": "csp/0/../00_ajaccio",
@@ -5701,7 +5701,7 @@
     },
     {
       "eventId": "2024-11-12-m08-autopolis",
-      "signature": "d485a4b961300cea",
+      "signature": "f2f2fb2855519668",
       "venue": "M08 Autopolis",
       "date": "2024-11-12",
       "track": "csp/0/../m08_autopolis",
@@ -13285,7 +13285,7 @@
     },
     {
       "eventId": "2024-11-19-rt-suzuka",
-      "signature": "e475c7fd6fa5aa50",
+      "signature": "c618f93af6ca98ca",
       "venue": "Rt Suzuka",
       "date": "2024-11-19",
       "track": "csp/0/../rt_suzuka",
@@ -21558,7 +21558,7 @@
     },
     {
       "eventId": "2024-11-26-vhe-interlagos",
-      "signature": "d67e5cc084173ffd",
+      "signature": "f26d2081850460ba",
       "venue": "Vhe Interlagos",
       "date": "2024-11-26",
       "track": "csp/0/../vhe_interlagos",

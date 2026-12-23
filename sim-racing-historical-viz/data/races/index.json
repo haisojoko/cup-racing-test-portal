@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
-  "lastUpdated": "2026-12-16T04:08:45.624990+00:00",
+  "lastUpdated": "2026-12-23T03:59:29.621842+00:00",
   "seasons": {
     "S10": {
       "file": "seasons/S10.json",
@@ -1287,6 +1287,17 @@
           "qualifying": 1,
           "practice": 0,
           "drivers": 18
+        },
+        {
+          "eventId": "2026-12-22-00-kalinago",
+          "venue": "Kalinago National A",
+          "venueOrder": 4,
+          "date": "2026-12-22",
+          "track": "csp/2144/../00_kalinago",
+          "races": 4,
+          "qualifying": 2,
+          "practice": 0,
+          "drivers": 17
         }
       ],
       "drivers": [

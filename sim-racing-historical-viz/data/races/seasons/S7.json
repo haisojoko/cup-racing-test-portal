@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S7",
-  "lastUpdated": "2026-12-16T04:08:43.454850+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.666723+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-06-11-ks-nurburgring",
-      "signature": "d6d12c21f0e30eb3",
+      "signature": "24545a0a65df7d0c",
       "venue": "Ks Nurburgring",
       "date": "2024-06-11",
       "track": "csp/0/../ks_nurburgring",
@@ -3237,7 +3237,7 @@
     },
     {
       "eventId": "2024-06-18-lilski-watkins-glen",
-      "signature": "e13afc4137d2d989",
+      "signature": "aa8517cee6891cd9",
       "venue": "Lilski Watkins Glen",
       "date": "2024-06-18",
       "track": "csp/0/../lilski_watkins_glen",
@@ -7484,7 +7484,7 @@
     },
     {
       "eventId": "2024-06-25-ks-brands-hatch",
-      "signature": "f1df465d4224bfe2",
+      "signature": "cde4c3abe9190ad2",
       "venue": "Ks Brands Hatch",
       "date": "2024-06-25",
       "track": "csp/0/../ks_brands_hatch",
@@ -10081,7 +10081,7 @@
     },
     {
       "eventId": "2024-07-02-spa",
-      "signature": "7b0c20370c0aec16",
+      "signature": "4954cdaecc66d2df",
       "venue": "Spa",
       "date": "2024-07-02",
       "track": "csp/0/../spa",

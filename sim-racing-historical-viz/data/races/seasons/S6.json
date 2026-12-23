@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S6",
-  "lastUpdated": "2026-12-16T04:08:43.400068+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.616848+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-04-16-midfield-raceway",
-      "signature": "dee0a0e91b2b86c3",
+      "signature": "b86b04b14ff2b2cb",
       "venue": "Midfield Raceway",
       "date": "2024-04-16",
       "track": "csp/0/../midfield_raceway",
@@ -3680,7 +3680,7 @@
     },
     {
       "eventId": "2024-04-23-vir",
-      "signature": "391ba801e2293de6",
+      "signature": "d5400a9080a9f6d8",
       "venue": "Vir",
       "date": "2024-04-23",
       "track": "csp/0/../vir",
@@ -8406,7 +8406,7 @@
     },
     {
       "eventId": "2024-04-30-ks-zandvoort",
-      "signature": "3500cdb3a653b86d",
+      "signature": "a6e338d05cb43751",
       "venue": "Ks Zandvoort",
       "date": "2024-04-30",
       "track": "csp/0/../ks_zandvoort",
@@ -12125,7 +12125,7 @@
     },
     {
       "eventId": "2024-05-07-ks-laguna-seca",
-      "signature": "b165836b5db69402",
+      "signature": "5aa9b79edca22d7f",
       "venue": "Ks Laguna Seca",
       "date": "2024-05-07",
       "track": "csp/0/../ks_laguna_seca",

@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S8",
-  "lastUpdated": "2026-12-16T04:08:43.532176+00:00",
+  "lastUpdated": "2026-12-23T03:59:27.735280+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2024-07-09-oran-park-lidar",
-      "signature": "2957f36ec41cae07",
+      "signature": "836032b9558d05b2",
       "venue": "Oran Park Lidar",
       "date": "2024-07-09",
       "track": "csp/0/../oran_park_lidar",
@@ -7153,7 +7153,7 @@
     },
     {
       "eventId": "2024-07-16-00-silver-coin",
-      "signature": "85590893a88b253b",
+      "signature": "b6b005a489d07378",
       "venue": "00 Silver Coin",
       "date": "2024-07-16",
       "track": "csp/0/../00_silver_coin",
@@ -12620,7 +12620,7 @@
     },
     {
       "eventId": "2024-07-23-tsukuba-circuit",
-      "signature": "ea1de6a8a4c1d45a",
+      "signature": "587bf867d1be5b7a",
       "venue": "Tsukuba Circuit",
       "date": "2024-07-23",
       "track": "csp/0/../tsukuba_circuit",
@@ -20126,7 +20126,7 @@
     },
     {
       "eventId": "2024-07-30-prototype-zwartkops-raceway",
-      "signature": "dce81f08191f247f",
+      "signature": "1437de27a73f5191",
       "venue": "Prototype Zwartkops Raceway",
       "date": "2024-07-30",
       "track": "csp/0/../prototype_zwartkops_raceway",

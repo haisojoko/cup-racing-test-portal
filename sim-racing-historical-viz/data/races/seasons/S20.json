@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "generator": "cup-racing-race-processor 0.3.0",
   "season": "S20",
-  "lastUpdated": "2026-12-16T04:08:44.540666+00:00",
+  "lastUpdated": "2026-12-23T03:59:28.609044+00:00",
   "unprocessed": [],
   "events": [
     {
       "eventId": "2026-02-24-rt-oulton-park",
-      "signature": "bbfdb5795363140e",
+      "signature": "095cb3fa812ba51c",
       "venue": "Rt Oulton Park",
       "date": "2026-02-24",
       "track": "csp/2144/../rt_oulton_park",
@@ -8025,7 +8025,7 @@
     },
     {
       "eventId": "2026-03-03-ddm-gt6-r246",
-      "signature": "d807cd639fea901d",
+      "signature": "d639e75621b9833c",
       "venue": "Ddm Gt6 R246",
       "date": "2026-03-03",
       "track": "csp/2144/../ddm_gt6_r246",
@@ -14256,7 +14256,7 @@
     },
     {
       "eventId": "2026-03-10-zw-midohio",
-      "signature": "124203b8fdd55e36",
+      "signature": "30dcfd12c0c20fb4",
       "venue": "Zw Midohio",
       "date": "2026-03-10",
       "track": "csp/2144/../zw_midohio",
@@ -22335,7 +22335,7 @@
     },
     {
       "eventId": "2026-03-17-doningtonpark2018",
-      "signature": "68800fd3b39fd329",
+      "signature": "a78e9629ac9aea83",
       "venue": "Doningtonpark2018",
       "date": "2026-03-17",
       "track": "csp/2144/../doningtonpark2018",
